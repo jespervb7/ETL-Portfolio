@@ -1,12 +1,5 @@
 [DefaultOutputDestinationSettings = [DestinationDefinition = [Kind = "Reference", QueryName = "DefaultDestination", IsNewTarget = true], UpdateMethod = [Kind = "Replace"], DestinationTypeSettings = [Kind = "Table"]], StagingDefinition = [Kind = "FastCopy"]]
 section Section1;
-shared DefaultDestination = let
-  Source = Lakehouse.Contents([CreateNavigationProperties = false, EnableFolding = false, HierarchicalNavigation = true, EnableVorder = true, OutputMetadataRefresh = true]),
-  #"Navigation 1" = Source{[workspaceId = "605b5796-17cb-4c40-a615-702a6726ae8c"]}[Data],
-  #"Navigation 2" = #"Navigation 1"{[lakehouseId = "fd9e9c25-32d5-4ecc-99ac-c5e050362b63"]}[Data],
-  #"Navigation 3" = #"Navigation 2"{[Id = "book_tracker", ItemKind = "Schema"]}[Data]
-in
-  #"Navigation 3";
 [BindToDefaultDestination = true]
 shared #"Reading log" = let
   Source = GoogleSheets.Contents("https://docs.google.com/spreadsheets/d/1gOuRbYrLzW8HkroB7JAmXcfhqu1mkVU-RgtswyxTtcI/edit?gid=0#gid=0"),
@@ -32,3 +25,10 @@ shared Author = let
   #"Changed column type" = Table.TransformColumnTypes(#"Promoted headers", {{"author_id", type text}, {"name", type text}, {"nationality", type text}})
 in
   #"Changed column type";
+shared DefaultDestination = let
+  Source = Lakehouse.Contents([CreateNavigationProperties = false, EnableFolding = false, HierarchicalNavigation = true]),
+  Navigation = Source{[workspaceId = "15e16e7e-2eb9-497f-af64-559ca7ee3b52"]}[Data],
+  #"Navigation 1" = Navigation{[lakehouseId = "a2c266c0-fd5d-425f-b295-659206dd3526"]}[Data],
+  #"Navigation 2" = #"Navigation 1"{[Id = "BookTracker", ItemKind = "Schema"]}[Data]
+in
+  #"Navigation 2";

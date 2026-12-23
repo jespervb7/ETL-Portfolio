@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "FACT_DbDGames"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "74f2b7ae-2785-9799-473a-e8c96a489b23"
+  }
+}

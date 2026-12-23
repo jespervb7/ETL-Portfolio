@@ -7,24 +7,30 @@
   "queryGroups": [],
   "documentLocale": "en-US",
   "queriesMetadata": {
+    "DefaultDestination": {
+      "queryId": "4ec581f6-96df-4148-9dfb-699db183197b",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "addons": {
+      "queryId": "ae2878f1-15cb-476b-bf28-a81894a7b2e2",
+      "queryName": "addons",
+      "loadEnabled": false
+    },
     "games": {
       "queryId": "956c9cad-258b-4871-9c99-2e6ddf50e765",
       "queryName": "games",
       "loadEnabled": false
     },
-    "survivors": {
-      "queryId": "92ffd2b9-4f04-4b80-b178-b3847ce65bad",
-      "queryName": "survivors",
+    "item_type": {
+      "queryId": "6cf16444-b402-4071-a95a-a5c927aff43b",
+      "queryName": "item_type",
       "loadEnabled": false
     },
     "items": {
       "queryId": "7cc9dccb-3a7b-4fc5-8add-cd1bda4980b7",
       "queryName": "items",
-      "loadEnabled": false
-    },
-    "item_type": {
-      "queryId": "6cf16444-b402-4071-a95a-a5c927aff43b",
-      "queryName": "item_type",
       "loadEnabled": false
     },
     "killers": {
@@ -37,28 +43,22 @@
       "queryName": "maps",
       "loadEnabled": false
     },
-    "addons": {
-      "queryId": "ae2878f1-15cb-476b-bf28-a81894a7b2e2",
-      "queryName": "addons",
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "30645ccd-48e5-465b-9b1b-97f8d7f08b15",
-      "queryName": "DefaultDestination",
-      "isHidden": true,
+    "survivors": {
+      "queryId": "92ffd2b9-4f04-4b80-b178-b3847ce65bad",
+      "queryName": "survivors",
       "loadEnabled": false
     }
   },
   "connections": [
     {
-      "path": "https://docs.google.com/spreadsheets/d/1F4i1LoJVP8sCAxWBG-yeh64kvbeuu2XD-2Y34XvounA/edit?usp=drive_web&ouid=114517673615382305882",
-      "kind": "GoogleSheets",
-      "connectionId": "{\"ClusterId\":\"55768579-e360-43a9-bc88-2f40c7ed9573\",\"DatasourceId\":\"229862bd-c401-4087-8f6d-60ecd7ac0db1\"}"
-    },
-    {
       "path": "Lakehouse",
       "kind": "Lakehouse",
-      "connectionId": "{\"ClusterId\":\"55768579-e360-43a9-bc88-2f40c7ed9573\",\"DatasourceId\":\"ab49ca0e-4024-432c-9dfa-e8816bff65ad\"}"
+      "connectionId": "{\"ClusterId\":\"22374648-a816-4033-ab6c-53e3d1f9101d\",\"DatasourceId\":\"668ec5c9-80cd-4795-952c-57beea5e02fa\"}"
+    },
+    {
+      "path": "https://docs.google.com/spreadsheets/d/1F4i1LoJVP8sCAxWBG-yeh64kvbeuu2XD-2Y34XvounA/edit?usp=drive_web&ouid=114517673615382305882",
+      "kind": "GoogleSheets",
+      "connectionId": "{\"ClusterId\":\"22374648-a816-4033-ab6c-53e3d1f9101d\",\"DatasourceId\":\"28a0f785-d149-4551-b2a2-214c438f0267\"}"
     }
   ]
 }

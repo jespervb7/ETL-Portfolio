@@ -27,6 +27,12 @@
       "queryName": "Dates",
       "loadEnabled": false
     },
+    "DefaultDestination": {
+      "queryId": "9cc5a899-32ac-4d72-8999-4cc809f0de60",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
     "Iterations": {
       "queryId": "f302dc21-3deb-4b96-ba9e-04a6160c0786",
       "queryName": "Iterations",
@@ -72,11 +78,6 @@
       "queryName": "WorkItemRevisions",
       "loadEnabled": false
     },
-    "WorkItems": {
-      "queryId": "d3da79ee-ec85-4b22-a06c-c0086be103a6",
-      "queryName": "WorkItems",
-      "loadEnabled": false
-    },
     "WorkItemSnapshot": {
       "queryId": "6019b276-954d-4b99-9624-d0ba885fe71b",
       "queryName": "WorkItemSnapshot",
@@ -87,15 +88,14 @@
       "queryName": "WorkItemTypeFields",
       "loadEnabled": false
     },
+    "WorkItems": {
+      "queryId": "d3da79ee-ec85-4b22-a06c-c0086be103a6",
+      "queryName": "WorkItems",
+      "loadEnabled": false
+    },
     "WorkItems_DataDestination": {
       "queryId": "b86831a4-696e-4318-b6ce-b916dd33f0da",
       "queryName": "WorkItems_DataDestination",
-      "isHidden": true,
-      "loadEnabled": false
-    },
-    "DefaultDestination": {
-      "queryId": "9cc5a899-32ac-4d72-8999-4cc809f0de60",
-      "queryName": "DefaultDestination",
       "isHidden": true,
       "loadEnabled": false
     }

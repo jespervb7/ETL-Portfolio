@@ -7,8 +7,18 @@
   "queryGroups": [],
   "documentLocale": "en-US",
   "queriesMetadata": {
+    "Author": {
+      "queryId": "6851d87e-fd78-428b-b74f-16023a5134e3",
+      "queryName": "Author",
+      "loadEnabled": false
+    },
+    "Books": {
+      "queryId": "23fd3065-2dc3-4bd0-b076-8644fa73400c",
+      "queryName": "Books",
+      "loadEnabled": false
+    },
     "DefaultDestination": {
-      "queryId": "a2c05ae5-0ae6-44fa-9c57-88838ea0fb5b",
+      "queryId": "d9e7719e-9f74-4ecd-8a3c-c5c6c7a68e48",
       "queryName": "DefaultDestination",
       "isHidden": true,
       "loadEnabled": false
@@ -17,28 +27,18 @@
       "queryId": "326ea933-2fd3-4863-8194-64e84e9d57c0",
       "queryName": "Reading log",
       "loadEnabled": false
-    },
-    "Books": {
-      "queryId": "23fd3065-2dc3-4bd0-b076-8644fa73400c",
-      "queryName": "Books",
-      "loadEnabled": false
-    },
-    "Author": {
-      "queryId": "6851d87e-fd78-428b-b74f-16023a5134e3",
-      "queryName": "Author",
-      "loadEnabled": false
     }
   },
   "connections": [
     {
-      "path": "Lakehouse",
-      "kind": "Lakehouse",
-      "connectionId": "{\"ClusterId\":\"55768579-e360-43a9-bc88-2f40c7ed9573\",\"DatasourceId\":\"ab49ca0e-4024-432c-9dfa-e8816bff65ad\"}"
-    },
-    {
       "path": "https://docs.google.com/spreadsheets/d/1gOuRbYrLzW8HkroB7JAmXcfhqu1mkVU-RgtswyxTtcI/edit?gid=0#gid=0",
       "kind": "GoogleSheets",
-      "connectionId": "{\"ClusterId\":\"55768579-e360-43a9-bc88-2f40c7ed9573\",\"DatasourceId\":\"82e8efb5-a785-4dcc-b5fa-e5084ab7a32b\"}"
+      "connectionId": "{\"ClusterId\":\"22374648-a816-4033-ab6c-53e3d1f9101d\",\"DatasourceId\":\"42dc842f-b563-4779-9f25-aed21cdb6394\"}"
+    },
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"22374648-a816-4033-ab6c-53e3d1f9101d\",\"DatasourceId\":\"668ec5c9-80cd-4795-952c-57beea5e02fa\"}"
     }
   ]
 }
